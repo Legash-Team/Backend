@@ -11,12 +11,9 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Environment Variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.*
 
 # Always keep example templates
 !.env.example
@@ -37,3 +34,4 @@ coverage/
 # Project specifics
 legash-docs/
 sprint-2/
+config.bat
